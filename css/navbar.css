@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+
+#background {
+    background-color: #0f1111;
+    height: 60px;
+    width: 100%;
+}
+
+#logo {
+    font-size: 25px;
+    color: #f08804;
+
+}
+
+a {
+    margin: 150px;
+    font-size: 18px;
+    text-decoration: none;
+    color: white;
+
+
+}
+
+button { 
+    color: white;
+    background-color: #f08804;
+}

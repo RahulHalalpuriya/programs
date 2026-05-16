@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    margin-left:200px;
+    margin-top:100px;
+    background-color:black;
+}
+
+#outer {
+    border: 20px solid rgb(52, 136, 24);
+    border-top: 20px solid blueviolet;
+
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+
+    margin-left: 40px;
+
+    margin-top: 100px;
+    box-sizing: border-box;
+    animation: loading 2s linear 1s 5 normal;
+}
+    @keyframes loading {
+        from {
+            transform: rotate(0deg);
+
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }

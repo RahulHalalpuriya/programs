@@ -1,0 +1,48 @@
+*{
+
+ background-image:url("../photo/mahadev.jpg");
+ background-size:cover;
+
+}div{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    float: left;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    font-weight: bold;
+    background-color:blueviolet;
+}
+#box1{
+    background-color: red;
+    height: 200px;
+    width: 200px;
+   
+}       
+
+
+/* @media(max-width:300px) {
+    p {
+        background-color: blue;
+    }
+}
+
+@media(min-width:300px)and (max-width:400px) {
+    p {
+        background-color: pink;
+    
+}
+
+@media(min-width:401px)and (max-width:600px) {
+    p {
+        background-color: red;
+    }
+}
+
+
+@media(min-width:600px) {
+    p {
+        background-color: green;
+    }
+} */
